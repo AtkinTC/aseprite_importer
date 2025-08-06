@@ -53,11 +53,8 @@ func _get_plugin_name():
 
 
 func _get_plugin_icon():
-	var editor_theme := editor_base_control.theme
-
-	if editor_theme.get_constant("dark_theme", "Editor"):
+	if EditorInterface.get_editor_theme().get_constant("dark_theme", "Editor"):
 		return LIGHT_ICON;
-
 	return DARK_ICON;
 
 
